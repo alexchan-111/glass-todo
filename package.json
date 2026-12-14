@@ -1,0 +1,40 @@
+{
+  "name": "glass-todo",
+  "version": "1.0.0",
+  "description": "Apple Liquid Glass Windows 11 Desktop Task Widget",
+  "main": "dist-electron/main.cjs",
+  "author": "AlexChan",
+  "license": "MIT",
+  "homepage": "https://github.com/1993500614-bot/glass-todo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1993500614-bot/glass-todo.git"
+  },
+  "scripts": {
+    "dev:renderer": "vite",
+    "build:renderer": "vite build",
+    "build:electron": "node scripts/build-electron.mjs",
+    "build:icons": "node scripts/generate-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && node scripts/generate-icons.mjs && vite build && node scripts/build-electron.mjs",
+    "test": "vitest run",
+    "pack": "tsc --noEmit && node scripts/generate-icons.mjs && vite build && node scripts/build-electron.mjs && electron-builder --win --dir"
+  },
+  "dependencies": {
+    "koffi": "^2.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^35.2.0",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.28.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.5",
+    "vitest": "^3.1.1"
+  }
+}

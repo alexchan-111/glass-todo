@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+*.zip
+*.sha256
+
+# Logs & temp
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.tmp
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
